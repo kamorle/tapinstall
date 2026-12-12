@@ -36,7 +36,7 @@ Plain Kotlin Android app, framework Activity, one dependency (AndroidX Core for 
 
 Built as a companion tool for **Keepbyte** — a private, fully offline AI companion app — after one too many trips through a file manager. If TapInstall saves you time too:
 
-☕ [Buy me a coffee](https://buymeacoffee.com/kamorle)
+☕ [Support on Ko-fi](https://ko-fi.com/kamorle)
 
 ## Licence
 
